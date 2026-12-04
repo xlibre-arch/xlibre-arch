@@ -1,5 +1,5 @@
 pkgbase = xlibre-xserver
-	pkgver = 25.1.12rc1
+	pkgver = 25.1.12rc2
 	pkgrel = 1
 	url = https://xlibre.net
 	arch = x86_64
@@ -50,7 +50,7 @@ pkgbase = xlibre-xserver
 	makedepends = xorg-xkbcomp
 	makedepends = xorgproto
 	depends = libsystemd.so
-	source = https://github.com/X11Libre/xserver/archive/refs/tags/xlibre-xserver-25.1.12-rc1.tar.gz
+	source = https://github.com/X11Libre/xserver/archive/refs/tags/xlibre-xserver-25.1.12-rc2.tar.gz
 	source = xvfb-run
 	source = xvfb-run.1
 	sha512sums = 45710691a013392f2538d220aa5fd7c494992f8929acc48915bb7bf9be64d91b62f66776309a314f7859d992af5705d4cadba74157de7a05693e64405749d758
