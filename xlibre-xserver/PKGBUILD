@@ -15,7 +15,7 @@ pkgname=(
 	'xlibre-xserver-xvfb'
 	'xlibre-xserver-devel' # devel last due to some checks there
 )
-pkgver=25.1.12rc2
+pkgver=25.1.12
 pkgrel=1
 arch=('x86_64')
 license=(
@@ -83,7 +83,7 @@ source=(
 	xvfb-run # with updates from FC master
 	xvfb-run.1
 )
-sha512sums=('45710691a013392f2538d220aa5fd7c494992f8929acc48915bb7bf9be64d91b62f66776309a314f7859d992af5705d4cadba74157de7a05693e64405749d758'
+sha512sums=('29b856aa834cc67fbc11fcb1b503819925a16c90f51c50214791271bb9953e75c971529cabf79dff1a28f9d73fd73bb477330ea6ff4585ff51245ac3d9f97824'
             '672375cb5028ba9cda286e317d17bd8c9a9039483e7f79c21f223fd08ba07655729e9f59a082f4b8f5d8de45a77a9e9affce1002fb8c6657e26ef1a490654e49'
             'de5e2cb3c6825e6cf1f07ca0d52423e17f34d70ec7935e9dd24be5fb9883bf1e03b50ff584931bd3b41095c510ab2aa44d2573fd5feaebdcb59363b65607ff22')
 
