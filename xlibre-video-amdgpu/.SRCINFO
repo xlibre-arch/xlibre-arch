@@ -1,6 +1,6 @@
 pkgbase = xlibre-video-amdgpu
 	pkgdesc = XLibre amdgpu video driver
-	pkgver = 25.1.3rc1
+	pkgver = 25.1.3rc2
 	pkgrel = 1
 	url = https://github.com/X11Libre/xf86-video-amdgpu
 	arch = x86_64
@@ -18,7 +18,7 @@ pkgbase = xlibre-video-amdgpu
 	conflicts = X-ABI-VIDEODRV_VERSION<28
 	conflicts = X-ABI-VIDEODRV_VERSION>=29
 	conflicts = xf86-video-amdgpu
-	source = https://github.com/X11Libre/xf86-video-amdgpu/archive/refs/tags/xlibre-xf86-video-amdgpu-25.1.3-rc1.tar.gz
-	sha512sums = 20378b5e17700991fee308946fbcfe89330e7ef7e22fd9fbb95695015a9640e56bd6e46fe5dc6f659a7c5fcf85fda38b5a08fe5ac3e071761012669b1f6abaad
+	source = https://github.com/X11Libre/xf86-video-amdgpu/archive/refs/tags/xlibre-xf86-video-amdgpu-25.1.3-rc2.tar.gz
+	sha512sums = c113d5bb1d888d310b12c9a88bcd9a29c5f1eaffb4ffdc98a9269cbda50b1601a28f1c591d1a66a393265edd68bd592fc664018d0cb35e295be4032fed5000da
 
 pkgname = xlibre-video-amdgpu
